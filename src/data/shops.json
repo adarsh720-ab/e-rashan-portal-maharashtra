@@ -1,0 +1,15 @@
+[
+  {
+    "id": "FPS001",
+    "name": "Jai Maharashtra Grahak Bhandar",
+    "owner": "Suresh Patil",
+    "area": "Dadar West",
+    "district": "Mumbai City",
+    "status": "Active",
+    "phone": "+91 9876543210",
+    "timing": "09:00 AM - 07:00 PM",
+    "address": "Shop No.12 Gokhale Road",
+    "lastStockUpdate": "Mar 10 2026",
+    "beneficiariesCount": 1250
+  }
+]

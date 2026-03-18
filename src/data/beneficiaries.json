@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Rajesh Sharma",
+    "cardNo": "MH2026001234",
+    "type": "PHH",
+    "familySize": 4,
+    "district": "Mumbai",
+    "village": "Dadar"
+  },
+  {
+    "name": "Sunita Pawar",
+    "cardNo": "MH2026005678",
+    "type": "AAY",
+    "familySize": 5,
+    "district": "Pune",
+    "village": "Kothrud"
+  },
+  {
+    "name": "Anil Deshmukh",
+    "cardNo": "MH2026009012",
+    "type": "PHH",
+    "familySize": 3,
+    "district": "Nagpur",
+    "village": "Sitabuldi"
+  }
+]
